@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adl-clearshelf.vercel.app/sitemap.xml

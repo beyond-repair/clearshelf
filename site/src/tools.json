@@ -1,0 +1,323 @@
+[
+ {
+  "n": "Hemingway Editor",
+  "u": "https://hemingwayapp.com/",
+  "c": "Writing & editing",
+  "d": "Highlights long or hard-to-read sentences and flags passive voice so you can tighten drafts."
+ },
+ {
+  "n": "LanguageTool",
+  "u": "https://languagetool.org/",
+  "c": "Writing & editing",
+  "d": "Grammar, style and spelling checker for more than 30 languages, usable in the browser."
+ },
+ {
+  "n": "Grammarly",
+  "u": "https://www.grammarly.com/",
+  "c": "Writing & editing",
+  "d": "Grammar and clarity checker with a free plan; the paid tier adds style and tone suggestions."
+ },
+ {
+  "n": "WordCounter",
+  "u": "https://wordcounter.net/",
+  "c": "Writing & editing",
+  "d": "Counts words, characters, sentences and paragraphs, and shows keyword density as you type."
+ },
+ {
+  "n": "Scribbr Citation Generator",
+  "u": "https://www.scribbr.com/citation/generator/",
+  "c": "Writing & editing",
+  "d": "Builds APA, MLA and Chicago citations from a URL, DOI, ISBN or title."
+ },
+ {
+  "n": "DeepL Translator",
+  "u": "https://www.deepl.com/en/translator",
+  "c": "Writing & editing",
+  "d": "Machine translation between many languages, with a free tier for shorter texts."
+ },
+ {
+  "n": "Diffchecker",
+  "u": "https://www.diffchecker.com/",
+  "c": "Writing & editing",
+  "d": "Compares two texts side by side and highlights what changed between versions."
+ },
+ {
+  "n": "Copyscape",
+  "u": "https://www.copyscape.com/",
+  "c": "Writing & editing",
+  "d": "Checks whether text on a web page appears elsewhere online; free search with limits, paid batch checks."
+ },
+ {
+  "n": "DupliChecker",
+  "u": "https://www.duplichecker.com/",
+  "c": "Writing & editing",
+  "d": "Free plagiarism and duplicate-content checker for pasted text or uploaded files."
+ },
+ {
+  "n": "Photopea",
+  "u": "https://www.photopea.com/",
+  "c": "Design & images",
+  "d": "Browser image editor that opens PSD, XD, Sketch and common image files, with no install."
+ },
+ {
+  "n": "Pixlr",
+  "u": "https://pixlr.com/",
+  "c": "Design & images",
+  "d": "Online photo editor with quick fixes, filters and layers."
+ },
+ {
+  "n": "BeFunky",
+  "u": "https://www.befunky.com/",
+  "c": "Design & images",
+  "d": "Photo editor, collage maker and graphic design tool in the browser."
+ },
+ {
+  "n": "Squoosh",
+  "u": "https://squoosh.app/",
+  "c": "Design & images",
+  "d": "Compresses and converts images in your browser, comparing before and after quality."
+ },
+ {
+  "n": "TinyPNG",
+  "u": "https://tinypng.com/",
+  "c": "Design & images",
+  "d": "Shrinks PNG, JPEG and WebP files with a free per-batch limit."
+ },
+ {
+  "n": "SVGOMG",
+  "u": "https://jakearchibald.github.io/svgomg/",
+  "c": "Design & images",
+  "d": "Optimises SVG files and shows the size saved, with a preview."
+ },
+ {
+  "n": "Coolors",
+  "u": "https://coolors.co/",
+  "c": "Design & images",
+  "d": "Generates and adjusts colour palettes; press space to shuffle."
+ },
+ {
+  "n": "Google Fonts",
+  "u": "https://fonts.google.com/",
+  "c": "Design & images",
+  "d": "Library of open-source fonts you can preview, download and use in projects."
+ },
+ {
+  "n": "Excalidraw",
+  "u": "https://excalidraw.com/",
+  "c": "Design & images",
+  "d": "Hand-drawn style whiteboard for diagrams, wireframes and quick sketches."
+ },
+ {
+  "n": "PDF24 Tools",
+  "u": "https://tools.pdf24.org/en/",
+  "c": "PDF & files",
+  "d": "Free online PDF tools: merge, split, compress, convert and sign."
+ },
+ {
+  "n": "iLovePDF",
+  "u": "https://www.ilovepdf.com/",
+  "c": "PDF & files",
+  "d": "Merge, split, compress, convert and edit PDFs online."
+ },
+ {
+  "n": "Smallpdf",
+  "u": "https://smallpdf.com/",
+  "c": "PDF & files",
+  "d": "PDF conversion, compression and editing tools with a free daily limit."
+ },
+ {
+  "n": "PDF2Go",
+  "u": "https://www.pdf2go.com/",
+  "c": "PDF & files",
+  "d": "Online PDF editor and converter."
+ },
+ {
+  "n": "CleverPDF",
+  "u": "https://www.cleverpdf.com/",
+  "c": "PDF & files",
+  "d": "Collection of PDF conversion and editing tools."
+ },
+ {
+  "n": "CloudConvert",
+  "u": "https://cloudconvert.com/",
+  "c": "PDF & files",
+  "d": "Converts documents, images, audio and video between formats, with free daily conversions."
+ },
+ {
+  "n": "Zamzar",
+  "u": "https://www.zamzar.com/",
+  "c": "PDF & files",
+  "d": "Online file converter supporting many document, image and media formats."
+ },
+ {
+  "n": "FreeConvert",
+  "u": "https://www.freeconvert.com/",
+  "c": "PDF & files",
+  "d": "Converts video, audio, image and document files online."
+ },
+ {
+  "n": "Convertio",
+  "u": "https://convertio.co/",
+  "c": "PDF & files",
+  "d": "Online converter for documents, images, audio, video and archives."
+ },
+ {
+  "n": "Online-Convert",
+  "u": "https://www.online-convert.com/",
+  "c": "PDF & files",
+  "d": "File conversion with options for output quality and size."
+ },
+ {
+  "n": "TinyWow",
+  "u": "https://tinywow.com/",
+  "c": "PDF & files",
+  "d": "Free PDF, image, video and writing tools in one place."
+ },
+ {
+  "n": "Invoice Generator",
+  "u": "https://invoice-generator.com/",
+  "c": "Money & admin",
+  "d": "Fill in an invoice in the browser and download it as a PDF."
+ },
+ {
+  "n": "Invoicely",
+  "u": "https://invoicely.com/",
+  "c": "Money & admin",
+  "d": "Online invoicing with a free plan for sending invoices."
+ },
+ {
+  "n": "Wave",
+  "u": "https://www.waveapps.com/",
+  "c": "Money & admin",
+  "d": "Accounting and invoicing software for small businesses with free starter features; check current plan details."
+ },
+ {
+  "n": "Calculator.net",
+  "u": "https://www.calculator.net/",
+  "c": "Money & admin",
+  "d": "Financial, math, health and other calculators, including loan, interest and percentage tools."
+ },
+ {
+  "n": "timeanddate.com",
+  "u": "https://www.timeanddate.com/",
+  "c": "Money & admin",
+  "d": "World clock, time zone converter, date calculator and calendar tools for scheduling across clients."
+ },
+ {
+  "n": "Q4 Tax Kit calculator",
+  "u": "https://adl-q4taxkit.vercel.app/",
+  "c": "Money & admin",
+  "d": "Free 2026 US Q4 estimated tax set-aside calculator for freelancers and sellers. Operated by Atomic Dream Labs, which also runs ClearShelf.",
+  "own": true
+ },
+ {
+  "n": "Clockify",
+  "u": "https://clockify.me/",
+  "c": "Time & productivity",
+  "d": "Time tracker for projects and billable hours with a free plan."
+ },
+ {
+  "n": "Toggl Track",
+  "u": "https://toggl.com/",
+  "c": "Time & productivity",
+  "d": "Time tracking for freelancers and teams, with reports on where hours go."
+ },
+ {
+  "n": "RescueTime",
+  "u": "https://www.rescuetime.com/",
+  "c": "Time & productivity",
+  "d": "Tracks how you spend time on apps and sites and reports focus patterns."
+ },
+ {
+  "n": "Notion",
+  "u": "https://www.notion.com/",
+  "c": "Time & productivity",
+  "d": "Notes, docs, databases and project pages in one workspace; free plan for individuals."
+ },
+ {
+  "n": "Trello",
+  "u": "https://trello.com/",
+  "c": "Time & productivity",
+  "d": "Kanban boards for tracking tasks and client projects."
+ },
+ {
+  "n": "Google Trends",
+  "u": "https://trends.google.com/trends/",
+  "c": "SEO & web",
+  "d": "Shows relative search interest for topics over time and by region."
+ },
+ {
+  "n": "Keyword Tool",
+  "u": "https://keywordtool.io/",
+  "c": "SEO & web",
+  "d": "Finds keyword suggestions from search autocomplete; full data needs a paid plan."
+ },
+ {
+  "n": "PageSpeed Insights",
+  "u": "https://pagespeed.web.dev/",
+  "c": "SEO & web",
+  "d": "Google's report on page speed and Core Web Vitals for mobile and desktop."
+ },
+ {
+  "n": "Similarweb",
+  "u": "https://www.similarweb.com/",
+  "c": "SEO & web",
+  "d": "Estimates website traffic and audience sources."
+ },
+ {
+  "n": "RealFaviconGenerator",
+  "u": "https://realfavicongenerator.net/",
+  "c": "SEO & web",
+  "d": "Creates favicon files for browsers, iOS and Android from one image."
+ },
+ {
+  "n": "ShipSmoke",
+  "u": "https://adl-shipsmoke.vercel.app/",
+  "c": "SEO & web",
+  "d": "Free post-deploy smoke test that checks a website for broken links, missing images and basic SEO tags. Operated by Atomic Dream Labs, which also runs ClearShelf.",
+  "own": true
+ },
+ {
+  "n": "Tables Generator",
+  "u": "https://www.tablesgenerator.com/",
+  "c": "SEO & web",
+  "d": "Builds HTML, Markdown, LaTeX and text tables in a visual editor."
+ },
+ {
+  "n": "JSON Formatter",
+  "u": "https://jsonformatter.org/",
+  "c": "SEO & web",
+  "d": "Formats, validates and converts JSON."
+ },
+ {
+  "n": "Regex101",
+  "u": "https://regex101.com/",
+  "c": "SEO & web",
+  "d": "Tests and explains regular expressions with match highlighting."
+ },
+ {
+  "n": "TermsFeed",
+  "u": "https://www.termsfeed.com/",
+  "c": "SEO & web",
+  "d": "Generators for privacy policies, terms and cookie notices."
+ },
+ {
+  "n": "FreePrivacyPolicy",
+  "u": "https://www.freeprivacypolicy.com/",
+  "c": "SEO & web",
+  "d": "Free privacy policy and terms generator for websites."
+ },
+ {
+  "n": "Moosend",
+  "u": "https://trymoo.moosend.com/bl9omheijnct",
+  "c": "Email & newsletters",
+  "d": "Email marketing platform with newsletters, automation and signup forms; lists a free trial.",
+  "aff": true
+ },
+ {
+  "n": "Mailchimp",
+  "u": "https://mailchimp.com/",
+  "c": "Email & newsletters",
+  "d": "Email marketing and audience tools with a free plan for small lists; check current limits."
+ }
+]
