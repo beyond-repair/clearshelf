@@ -27,3 +27,10 @@ Left out on purpose: INDEXNOW_KEY.txt.
 - Contact email for everything: atomic.dream.labs@gmail.com.
 - Nothing goes live or is sent until Scrutinizer passes it. Reviews: beyond-repair/adl-operations, governance/REVIEWS.md.
 - Verified revenue across all products: $0.
+
+## Operating state checked Dec 23, 2026, about 2:03 AM ET (read-only)
+- This repository is public on GitHub. The line under the title saying "Private product repository" and the rule "Private repository. Keep it private" are out of date.
+- Live site https://adl-clearshelf.vercel.app/ returns HTTP 200.
+- How it makes money: the disclosed Moosend affiliate link, which redirects (HTTP 302) to moosend.com with the partner key, plus labelled links to other Atomic Dream Labs sites. It does not need the Stripe key.
+- The live page still uses the name "Q4 Tax Kit" in its links to https://adl-q4taxkit.vercel.app/, which is now the year-round tax kit.
+- Verified revenue: $0.
